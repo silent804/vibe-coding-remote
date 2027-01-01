@@ -43,6 +43,9 @@ class TestPackagingAndDeploy(unittest.TestCase):
         for section in ("[Unit]", "[Service]", "[Install]"):
             self.assertIn(section, mapper_text)
         self.assertIn("g9n9n-remote", mapper_text)
+        self.assertIn("PartOf=graphical-session.target", mapper_text)
+        self.assertIn("WantedBy=graphical-session.target", mapper_text)
+        self.assertNotIn("WantedBy=default.target", mapper_text)
 
         atv_text = atvvoice_service.read_text(encoding="utf-8")
         for section in ("[Unit]", "[Service]", "[Install]"):
