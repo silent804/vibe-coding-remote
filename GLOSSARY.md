@@ -1,6 +1,6 @@
 # Glossary
 
-本文件定義 `vibe-codeing-remote` 專案的共用術語與系統邊界。
+本文件定義 `vibe-coding-remote` 專案的共用術語與系統邊界。
 
 - **G9N9N**：Google Chromecast with Google TV 隨附的藍牙語音遙控器（USB/BLE `18d1:9450`，硬體版本 `0x0110`）。透過標準藍牙 HID 傳送按鍵事件，並透過 Google 專有的 ATVV 協定傳送語音。
 - **ATVV (Android TV Voice over BLE)**：Google 用於藍牙低功耗遙控器的專有語音串流 GATT 協定，使用 IMA-ADPCM 壓縮音訊，非標準 HFP/HSP 藍牙麥克風。
